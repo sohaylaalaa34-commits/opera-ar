@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khedivial Opera House – AR</title>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#16222c;color:#fff;text-align:center}
+h1{font-size:22px;margin:18px 12px 4px}p{margin:0 12px 10px;color:#c9d2d8;font-size:15px}
+model-viewer{width:100vw;height:75vh;background:#e9e4da}
+.ar{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#e8833a;color:#fff;border:0;border-radius:24px;padding:14px 26px;font-size:17px;font-weight:600}
+</style>
+</head>
+<body>
+<h1>Khedivial Opera House – Reconstruction</h1>
+<p>Azbakeya, Cairo, 1869–1971. Orange = our reconstruction edits.</p>
+<model-viewer src="khedivial_opera_house.glb" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"
+  scale="0.01 0.01 0.01" camera-controls auto-rotate shadow-intensity="1" alt="3D model of the reconstructed Khedivial Opera House">
+  <button slot="ar-button" class="ar">View in AR</button>
+</model-viewer>
+</body>
+</html>

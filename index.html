@@ -5,17 +5,17 @@
 <style>
 body{margin:0;font-family:system-ui,sans-serif;background:#5e1a2b;color:#fbf3e4;text-align:center}
 h1{font-size:21px;margin:14px 12px 4px}p{margin:0 14px 10px;font-size:15px;line-height:1.35}
-nav{flex-wrap:wrap}nav button{min-width:30%}nav,.size{display:flex;gap:6px;padding:8px}button{font:600 15px system-ui,sans-serif;min-height:46px;border:0;border-radius:6px;cursor:pointer}
+nav,.size{display:flex;gap:6px;padding:8px}button{font:600 15px system-ui,sans-serif;min-height:46px;border:0;border-radius:6px;cursor:pointer}
 nav button,.size button{flex:1;background:#7d2f43;color:#fff}button[aria-pressed=true]{background:#f5c78c!important;color:#3d0f1b!important}
 model-viewer{width:100vw;height:58vh;background:#e9e4da}
 .ar{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#b8500f;color:#fff;padding:0 30px;font-size:18px;white-space:nowrap}
 </style></head><body>
-<nav id="m"><button data-m="opera">Opera</button><button data-m="obelisk">Obelisk</button><button data-m="mosque">Mosque</button><button data-m="axe">Axe</button><button data-m="obelisk2">Obelisk 2</button><button data-m="lion">Lion</button></nav>
+<nav id="m"><button data-m="opera">Opera</button><button data-m="obelisk">Obelisk</button><button data-m="mosque">Mosque</button><button data-m="axe">Axe</button></nav>
 <h1 id="t"></h1><p id="d"></p>
 <model-viewer id="v" src="opera_table.glb" ar ar-modes="scene-viewer webxr quick-look" ar-scale="auto" camera-controls auto-rotate shadow-intensity="1" alt="3D model"><button slot="ar-button" class="ar">View in AR</button></model-viewer>
 <div class="size" id="s"><button data-s="table">Table size</button><button data-s="site">On-site size</button></div>
 <script>
-const M={opera:['Khedivial Opera House','Opened 1869, lost to fire in 1971. Orange shows our own design changes.'],obelisk:['Tahrir obelisk','Digital model based on photographs.'],mosque:['Muhammad Ali Mosque','Simplified model.'],axe:['Ornamental axe','Model based on our CAD drawing.'],obelisk2:['Obelisk with round steps','Obelisk on its pedestal and round stepped base.'],lion:['Lion statue','Lion on a pedestal in front of a pillar.']};
+const M={opera:['Khedivial Opera House','Opened 1869, lost to fire in 1971. Orange shows our own design changes.'],obelisk:['Tahrir obelisk','Digital model based on photographs.'],mosque:['Muhammad Ali Mosque','Simplified model.'],axe:['Ornamental axe','Model based on our CAD drawing.']};
 let m=M[location.hash.slice(1)]?location.hash.slice(1):'opera',s='table';
 function show(){v.src=m+'_'+s+'.glb';v.alt='3D model of the '+M[m][0];t.textContent=M[m][0];d.textContent=M[m][1];
 document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));}
